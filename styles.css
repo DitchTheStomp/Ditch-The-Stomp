@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'); 
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+
+.luckiest-guy-regular {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  color:#2CFF05
+}
+h1 {
+  text-align: center;
+  background-color: rgb(255, 0, 217);
+  background-image: radial-gradient(rgb(42, 46, 255) 20%, transparent 20%),
+    radial-gradient(#1500ff 20%, transparent 20%);
+  background-size: 50px 40px;
+  background-position: 0 0, 20px 20px;
+  color:rgb(51, 255, 0);
+  margin: 30px auto;
+  font-size: xx-large;
+  filter: contrast(1.6);
+  width: fit-content;
+  border-radius: 999px;
+}
+p {
+  text-align: center;
+  color: #dde1ff;
+  font-size: x-large;
+}
+img {
+  filter:contrast(1.7);
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+  text-align: center;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+
+.img-cool {
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  border: 19px ridge #ff0095;
+  outline: 4px dashed #000000;
+  outline-offset:-5px;
+}
+.imgaorta {
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  border: 22px ridge #ff0095;
+  outline-offset:-5px;
+}
+
+.collection {
+  width: 100%;
+  max-width: 359px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: inline-block;
+  margin: 15px;
+  border-radius: 12px;
+  border: 15px solid #8cff00;
+  box-shadow: 0 0 34px rgb(255, 246, 255);
+  box-sizing: border-box;
+  outline: 6px solid rgb(255, 17, 255);
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+#warNING {
+  color: rgb(170, 0, 255);
+  size: 25px;
+  text-align: center;
+}
+a {
+  display: block;
+  color:#0ed0ea;
+  font-size: x-large;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+.kaito {
+  color:#d0ff00;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+a:hover {
+  display: block;
+  color:#bff0f6;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+
+.ibm-plex-mono-regular {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.pmo {
+  display: block;
+  color: #0ed0ea;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+.r0w {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+li {
+  color: #55ffff;
+  align-items: center;
+  font-size: x-large;
+  list-style-type: none;
+}
+.pmo:hover {
+  display: block;
+  color: #00ff1a;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+#inertia {
+  color:#C500ED;
+  cursor: url('cursor/gold_main.cur'),auto;
+}
+.RIIN {
+  width:639px;
+  height: auto;
+  float: left;
+  margin-right: 15px;
+  margin-bottom: 10px;
+  margin-top: 33px;
+}
+.yah {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.miku-hair {
+  color: rgb(2, 255, 2);
+  margin-top: 38px;
+}
+h4 {
+  color: #00FFFF;
+  text-shadow: 0 0 12px rgb(245, 237, 237);
+  font-size: xx-large;
+  text-align: center;
+}
+h3 {
+  color:#6600FF;
+  font-size:xx-large;
+  text-shadow: #F6EA00;
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 13px;
+}
+.hugtno {
+  justify-content: center;
+  align-items: center;
+  clear: both;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.WCO {
+  color: #ffffff;
+}
+.oura {
+  font-size: xx-large;
+  color: #ff18e0;
+  background-color: rgb(104, 222, 255);
+  background-size: 20px 35px;
+  background-position: 0 0, 20px 20px;
+  margin: 30px;
+  font-size: xx-large;
+  filter: contrast(1.6);
+  box-shadow: 0 0 23px 6px #1b32ff;
+  outline: 4px solid #6067a4;
+}
+.nunu {
+  color:#00ff77;
+  font-size: xx-large;
+}
+#meerkat {
+  color: #FF3503;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  border:none;
+  text-shadow: 
+  0 0 4px #ffffff,
+  0 0 10px #FF3503,
+  0 0 22px #FF3503,
+  0 0 42px #d91e00;
+}
+.science-gothic-text {
+  font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+}
+.zika {
+  width: 654px;
+  height: auto;
+}
+figcaption {
+  color:#8ef4ff;
+  font-size: large;
+}
+#jjjj {
+  color:#ff33d6;
+  background-color: #000000;
+  background-size: 77px 57px;
+  background-image: none;
+}
+h6 {
+  color: #15ff00;
+  font-size: x-large;
+}
+#jojo {
+  color: #FF5F00;
+}
+#jotaro {
+  color:#36abff;
+}
+#ugly {
+  color:#FFFF00;
+  font-size:xx-large;
+}
+footer {
+  color:#17F105;
+  font-size: larger;
+}
+#nenonunu {
+  color:#2400ff;
+  font-size: x-large;
+  background-color: rgb(27, 255, 2);
+  background: linear-gradient(90deg, #f2ff00, #ff00d9);
+  text-align: center;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 9px 17px;
+}
+.smol {
+  width: 455px;
+  height: auto;
+}
